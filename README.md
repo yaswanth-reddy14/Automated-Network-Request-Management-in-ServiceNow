@@ -1,41 +1,21 @@
 # Automated Network Request Management in ServiceNow
 
-##  Overview
-Project Description:
-This project aims to design and implement a streamlined, automated solution for managing network-related service requests within ServiceNow. It enables end users to submit requests for network services through a user-friendly self-service portal.
-The system leverages ServiceNow’s workflow engine, catalog items, and approval processes to ensure requests are properly captured, validated, and routed for fulfillment. Upon submission, requests trigger automated notifications, task assignments, and—where applicable—integration with network automation tools or scripts to fulfill standard requests without manual intervention.
+This project documents a ServiceNow self-service catalog for network-related requests. The workflow captures requests, routes them for approval and fulfillment, and sends status notifications. Optional infrastructure orchestration is part of the documented design.
 
-Key Features:
-Custom service catalog for common network requests
+## Project materials
 
+- [Workflow demonstration video](Demo%20Link%20%281%29.mp4). Open or download the MP4 from GitHub.
+- [Project documentation PDF](SI-31235-1757496031.pdf).
 
-Dynamic forms to capture relevant request details
+## Workflow
 
+- Catalog items and dynamic forms capture the request details.
+- Approval and task assignment depend on the request type and sensitivity.
+- Requesters and technicians receive status updates and notifications.
+- Reports track request volume, resolution time, and SLA adherence.
 
-Automated approval workflows based on request type and sensitivity
+## Deployment and validation
 
+The repository contains the recording and documentation. The ServiceNow catalog records, flows or workflows, roles, and application packages are maintained in the original instance. There is no repository build command, environment file, or Render or Vercel target.
 
-Integration with infrastructure management or orchestration tools (optional)
-
-
-Real-time status updates and notifications to requesters and technicians
-
-
-Reporting and analytics on request volume, resolution time, and SLA adherenc
-
----
-
-## Demo
-You can check out the demo here:  
-[ Demo Link](https://drive.google.com/file/d/1Ar0veq1vwb2G3vQoxGGupFifhIN993H_/view)
-
----
-
-##  Project Documentation
-For detailed information, refer to the project documentation:  
-[ Project Doc](https://workdrive.zohoexternal.com/writer/open/fo0xs2e92eccb7cef43318c70a82959bf40ff?authId=%7B%22linkId%22%3A%225k2wApaKxkt-LYmlU%22%7D)  
-
- **Passkey to access document:** `4mngVFS`
-
----
-
+An authorized instance owner can provide an application package or [publish the application to an update set](https://www.servicenow.com/docs/r/application-development/t_PublishApplicationsToAnUpdateSet.html). Use a nonproduction ServiceNow instance to review dependencies and confirm that the catalog item appears for an authorized requester. Submit a sample request with test accounts and verify approval routing, task assignment, notifications, and status changes. Validate any optional orchestration separately with a sandbox connection.
